@@ -1,0 +1,5 @@
+/* Token kecil agar warna merek konsisten di seluruh halaman. */
+:root {
+  --brand-red: #e11d48;
+  --brand-deep-red: #9f1239;
+}
